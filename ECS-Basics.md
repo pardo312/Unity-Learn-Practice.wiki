@@ -7,7 +7,7 @@
 - To use ECS you will need to add this package: com.unity.entities
 - To use the RenderMesh Component In ECS add this package: com.unity.rendering.hybrid
 
-## ECS Conecept
+## ECS Concept
 
 ECS is the a new way to work the architecture of your game in Unity. **Instead of** having a monobehaviour script that handles both the logic and the data of the entity(Ex: player) **we will have** the next architecture:
 
