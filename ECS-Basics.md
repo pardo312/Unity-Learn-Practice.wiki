@@ -12,5 +12,5 @@ ECS is the a new way to work the architecture of your game in Unity. **Instead o
 
 ## Tips and Tricks
 
-To use ECS you will need to add this package: com.unity.entities
-To use the RenderMesh Component In ECS add this package: com.unity.rendering.hybrid
+- To use ECS you will need to add this package: com.unity.entities
+- To use the RenderMesh Component In ECS add this package: com.unity.rendering.hybrid
