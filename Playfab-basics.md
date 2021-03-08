@@ -1,0 +1,1 @@
+In this section we will talk about the implementation and configuration of the Playfab SDK for unity.
