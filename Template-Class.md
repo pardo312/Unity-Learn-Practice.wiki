@@ -1,4 +1,4 @@
-# 🏗Initilization of the API🏗
+# 🏗Template Class🏗
 
 For the user Login PlayFab recommends to use this template to start creating the login of your app:
 
@@ -33,11 +33,4 @@ public class PlayFabLogin : MonoBehaviour
     }
 }</code></pre>
 
-From this code we can extract various parts that will help us undertand better some of the working of this system.
-
-First come this part, in which we initialize the API ID of the player with an unique ID for future request:
-
-<pre><code>var request = new LoginWithCustomIDRequest { CustomId = "GettingStartedGuide", CreateAccount = true};
-PlayFabClientAPI.LoginWithCustomID(request, OnLoginSuccess, OnLoginFailure);</code> </pre>
-
-The LoginWithCustomID method take the request and, this is the important part, 2 _**callbacks**_ that will have the logic in each case (failure or success)
+In the next section of the wiki we are going to explain how to modify this code to add a real authentication service.
