@@ -34,3 +34,11 @@ public class PlayFabLogin : MonoBehaviour
 }
 
 </code></pre>
+
+From this code we can extract various parts that will help us undertand better some of the working of this system.
+
+First come this part
+
+
+var request = new LoginWithCustomIDRequest { CustomId = "GettingStartedGuide", CreateAccount = true};
+PlayFabClientAPI.LoginWithCustomID(request, OnLoginSuccess, OnLoginFailure);
