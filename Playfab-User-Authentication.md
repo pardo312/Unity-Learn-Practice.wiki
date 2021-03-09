@@ -25,3 +25,16 @@ Works really similar to the register, take a look...
     Password = userPassword
 };
 PlayFabClientAPI.LoginWithEmailAddress(request, OnLoginSuccess, OnLoginFailure);</code></pre>
+
+# RequestResponse Callback
+
+If you can see, in both singup and login we pass the respective OnRequestSuccess and OnRequestFailure, This methods will usually have the logic to show a message to the player in each case. Also can contains some logic like storing the email and password in a PlayerPref in order to remember that the user is alredy login when he restarts or comes back the app. Something like this: 
+
+<pre><code>private void OnRegisterSuccess(RegisterPlayFabUserResult result)
+{
+    Debug.Log("Congratulations, you made your first successful registe!");
+    PlayerPrefs.SetString("EMAIL", userEmail);
+    PlayerPrefs.SetString("PASSWORD", userPassword);
+    loginPanel.SetActive(false);
+    logoutButton.SetActive(true);
+}</code></pre>
