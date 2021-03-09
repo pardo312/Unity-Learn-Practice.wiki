@@ -1,6 +1,6 @@
 One we have set the Initial API of playfab we can access its requests. For example we will initiate with the singUpRequest...
 
-# Singup
+# 🆕Singup🆕
 
 <pre><code>var registerRequest = new RegisterPlayFabUserRequest
 {
@@ -15,7 +15,7 @@ In the first parth we set up the necesary attributes that the method neeeds into
 
 Next up the login.
 
-# Login
+# ✅Login✅
 
 Works really similar to the register, take a look...
 
@@ -26,7 +26,7 @@ Works really similar to the register, take a look...
 };
 PlayFabClientAPI.LoginWithEmailAddress(request, OnLoginSuccess, OnLoginFailure);</code></pre>
 
-# RequestResponse Callback
+# ♻RequestResponse Callback♻
 
 If you can see, in both singup and login we pass the respective OnRequestSuccess and OnRequestFailure, This methods will usually have the logic to show a message to the player in each case. Also can contains some logic like storing the email and password in a PlayerPref in order to remember that the user is alredy login when he restarts or comes back the app. Something like this: 
 
