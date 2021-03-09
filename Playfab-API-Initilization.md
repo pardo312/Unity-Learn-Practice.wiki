@@ -1,4 +1,4 @@
-# 🧑Initilization of the API🧑
+# 🏗Initilization of the API🏗
 
 For the user Login PlayFab recommends to use this template to start creating the login of your app:
 
