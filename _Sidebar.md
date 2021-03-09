@@ -10,3 +10,5 @@
 **PlayFab**
 
 * [Introduction](https://github.com/pardo312/Unity-Learn-Practice/wiki/Playfab-basics)
+* [API Initialization](https://github.com/pardo312/Unity-Learn-Practice/wiki/Playfab-API-Initilization)
+* [Player Authentication](https://github.com/pardo312/Unity-Learn-Practice/wiki/Playfab-User-Authentication)
