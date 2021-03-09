@@ -12,7 +12,12 @@ PlayFabClientAPI.RegisterPlayFabUser(registerRequest, OnRegisterSuccess, OnRegis
 
 In the first parth we set up the necesary attributes that the method neeeds into a RegisterPlayFabUserRequest structure, then we tell the API to register the player with those attributes. Easy right?
 
-Next up the login. Works really similar to the register, take a look:
+
+Next up the login.
+
+# Login
+
+Works really similar to the register, take a look...
 
 <pre><code> var request = new LoginWithEmailAddressRequest
 {
