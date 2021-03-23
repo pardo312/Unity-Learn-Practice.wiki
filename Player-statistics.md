@@ -17,6 +17,15 @@ For posting stats we will use the next method:
     error => { Debug.LogError(error.GenerateErrorReport()); });
 }</code></pre>
 
+Remember that in order to use this method you will hace to activate the next settings in the playfab dashboard:
+
+<p align="center">
+<img width="30%" src="https://i.imgur.com/HnyMgwq.png">
+</p>
+
+<p align="center">
+<img width="70%" src="https://i.imgur.com/BfCqx1x.png">
+</p>
 
 # ⏬Getting Stats⏬
 
