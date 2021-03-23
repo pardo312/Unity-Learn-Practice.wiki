@@ -2,6 +2,9 @@
 
 * [Home Page](https://github.com/pardo312/Unity-Learn-Practice/wiki/Home)
 
+**General**
+* [Delegates, Events, Funcs and Actions](https://github.com/pardo312/Unity-Learn-Practice/wiki/Delegates,-Events,-Funcs-and-Actions)
+
 **Game Design Patterns**
 * [Command](https://github.com/pardo312/Unity-Learn-Practice/wiki/Command)
 
