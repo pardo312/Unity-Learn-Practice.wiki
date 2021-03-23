@@ -35,3 +35,14 @@ entityManager.CreateEntity(entityArchetype, entityArray);
 </code></pre>
 
 # ⚙Creation of System⚙
+
+A system will handle all the logic that we are going to apply to the components. So for each entity we are going to that the reference of a certain component a modify it the way we want. In this example we are modifying the level of the player, so we take the LevelComponent reference and we add 1 to his level attribute every frame.
+
+<pre><code>public class LevelUpSystem : ComponentSystem
+{
+    protected override void OnUpdate(){
+        Entities.ForEach((ref LevelComponent levelComponent) =>{
+            levelComponent.level += 1f * Time.DeltaTime;
+        });
+    }
+}</code></pre>
