@@ -1,6 +1,6 @@
 # 🕹Command Pattern🕹
 
-The command pattern is a parent that will rely the execution of certain actions to a command processor and the logic of that actions to each command. The pattern also allow us to have a persistence of this actions, this is the major utility of this pattern. For example, if we want to store the actions that a player did during a match in order to save a replay of that match, we will probably use the command pattern.
+The command pattern will rely the execution of certain actions to a command processor and the logic of that actions to each command. The pattern also allow us to have a persistence of this actions, this is the major utility of this pattern. For example, if we want to store the actions that a player did during a match in order to save a replay of that match, we will probably use the command pattern.
 
 In this example we are going to make an undo functionality of the movements the player does. For this we will use this infrastructure:
 
