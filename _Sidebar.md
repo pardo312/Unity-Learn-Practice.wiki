@@ -16,3 +16,4 @@
 * [Template Class](https://github.com/pardo312/Unity-Learn-Practice/wiki/Template-Class)
 * [Player Authentication](https://github.com/pardo312/Unity-Learn-Practice/wiki/Playfab-User-Authentication)
 * [Mobile Authentication](https://github.com/pardo312/Unity-Learn-Practice/wiki/Mobile-Authentication)
+* [Player Statistics](https://github.com/pardo312/Unity-Learn-Practice/wiki/Player-statistics)
