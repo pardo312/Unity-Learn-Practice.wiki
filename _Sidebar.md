@@ -7,6 +7,8 @@
 
 **Game Design Patterns**
 * [Command](https://github.com/pardo312/Unity-Learn-Practice/wiki/Command)
+* [Flyweight]
+(https://github.com/pardo312/Unity-Learn-Practice/wiki/Flyweight-pattern)
 
 **ECS**
 
