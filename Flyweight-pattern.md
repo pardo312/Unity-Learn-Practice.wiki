@@ -2,7 +2,7 @@
 
 This pattern focuses on separting the dynamic data from the static data in order to avoid reusing this last type of data in RAM over an over.
 
-For exmaple, you have an enemy, specifically an orc. The orc has a currentLife, a maxLife and an attackSpeed. The currentLife is a dynamic atrribute because it changes trough time. However, the maxLife and the attackSpeed are STATIC attributes because they don't change in the entire gameplay.
+For example, you have an enemy, specifically an orc. The orc has a currentLife, a maxLife and an attackSpeed. The currentLife is a dynamic atrribute because it changes trough time. However, the maxLife and the attackSpeed are STATIC attributes because they don't change in the entire gameplay.
 
  In the case of unity, we are going to store that static data on Scriptable Objects.
 
