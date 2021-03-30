@@ -19,5 +19,5 @@ Why Scriptable Objects you may ask? Well there are 3 solutions static data separ
 Example of Scriptable Object:
 
 <p align="center">
-<img width="30%" src="https://i.imgur.com/plbRLoY.png">
+<img width="60%" src="https://i.imgur.com/plbRLoY.png">
 </p>
