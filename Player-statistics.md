@@ -1,6 +1,6 @@
 Up next, we will see the player statistics. This one is pretty simple, there are 2 methods, one for posting the stats and one for getting the stats.
 
-# ⏫Posting Stats⏫⏬
+# ⏫Posting Stats⏫
 For posting stats we will use the next method:
 
 <pre><code>public void UploadStats() {
