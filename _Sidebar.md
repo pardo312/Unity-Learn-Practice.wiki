@@ -7,7 +7,8 @@
 
 **Game Design Patterns**
 * [Command](https://github.com/pardo312/Unity-Learn-Practice/wiki/Command)
-* [Flyweight](https://github.com/pardo312/Unity-Learn-Practice/wiki/Flyweight-pattern)
+* [Flyweight pattern & Scriptable Objects](https://github.com/pardo312/Unity-Learn-Practice/wiki/Flyweight-pattern-&-Scriptable-Objects)
+* [Observer pattern](https://github.com/pardo312/Unity-Learn-Practice/wiki/Observer-pattern)
 
 **ECS**
 
@@ -21,3 +22,4 @@
 * [Player Authentication](https://github.com/pardo312/Unity-Learn-Practice/wiki/Playfab-User-Authentication)
 * [Mobile Authentication](https://github.com/pardo312/Unity-Learn-Practice/wiki/Mobile-Authentication)
 * [Player Statistics](https://github.com/pardo312/Unity-Learn-Practice/wiki/Player-statistics)
+* [Leaderboard](https://github.com/pardo312/Unity-Learn-Practice/wiki/Leaderboard)
