@@ -23,3 +23,4 @@
 * [Mobile Authentication](https://github.com/pardo312/Unity-Learn-Practice/wiki/Mobile-Authentication)
 * [Player Statistics](https://github.com/pardo312/Unity-Learn-Practice/wiki/Player-statistics)
 * [Leaderboard](https://github.com/pardo312/Unity-Learn-Practice/wiki/Leaderboard)
+* [Player Data](https://github.com/pardo312/Unity-Learn-Practice/wiki/Player-Data)
