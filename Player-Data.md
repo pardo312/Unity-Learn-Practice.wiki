@@ -27,11 +27,21 @@ Like the previous parts of the wiki, we will create a request for the player dat
 
 If hadn't any player Data for this player we proceed to create a new one: 
 
-<pre><code>private void UpdateDisplayName(){
-        var requestUpdateDisplayName = new UpdateUserTitleDisplayNameRequest{DisplayName = username};
-        PlayFabClientAPI.UpdateUserTitleDisplayName(requestUpdateDisplayName, OnDisplayNameSuccess, LogPlayFabError);
-
-    }
-    private void OnDisplayNameSuccess(UpdateUserTitleDisplayNameResult result){
-        Debug.Log("Display Name: " + result.DisplayName);
+<pre><code>public static void SetUserData() {
+    PlayFabClientAPI.UpdateUserData(new UpdateUserDataRequest() {
+        Data = new Dictionary<string, string>() {
+            {"InventorySize", "5"},
+            {"Inventory0", "Sword"},
+            {"Inventory1", "Shield"},
+            {"Inventory2", "Bow"},
+            {"Inventory3", "Spell"},
+            {"Inventory4", "Potion"},
+        }
+    },
+    result => Debug.Log("Successfully updated user data"),
+    error => {
+        Debug.Log("Error setting player inventory");
+        Debug.Log(error.GenerateErrorReport());
+    });
+    GetUserData();
 }</code></pre>
