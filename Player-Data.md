@@ -23,7 +23,7 @@ Like the previous parts of the wiki, we will create a request for the player dat
     GetUserData();
 }</code></pre>
 
-# ⏬Set Display name⏬
+# ⏫Set player Data⏫
 
 If hadn't any player Data for this player we proceed to create a new one: 
 
