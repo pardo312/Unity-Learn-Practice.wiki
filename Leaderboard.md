@@ -21,7 +21,7 @@ Like the previous parts of the wiki, we will create a request for the leaderboar
         Debug.LogError(error.GenerateErrorReport());
 }</code></pre>
 
-# ⏬Set Display name⏬
+# 📐Set Display name📐
 
 If we want to show a display name for this games(not the username of the player but a new Display name for the game) we will need to set it up to the player, we could do this when the player sing up for the first time: 
 
