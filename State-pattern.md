@@ -4,9 +4,9 @@ The state pattern is used when, as the name says, we know we will have certain s
 
 Example: Pokemon game. The behaviours can be attack, heal, use item, etc. For the states of the game there could be a PlayerTurn and an EnenyTurn, also a beggining and end state.
 
-# Implementation
+# 🏗 Implementation 🏗
 
-## Abstracts
+## 🧱 Abstracts 🧱
 
 We will use 2 abstract classes
 
@@ -37,7 +37,7 @@ The state will have the previosly described behaviours, but each instance of the
     }
 }</pre></code>
 
-## Abstracts implementations
+## ⚒ Abstracts implementations ⚒
 
 - BattleSystem (StateManager)
 
