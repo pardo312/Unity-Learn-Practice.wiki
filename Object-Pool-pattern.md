@@ -21,7 +21,8 @@ In our example we will examine an ability system, so it will look something like
 The ability factory will have a constructor that will search for every Ability in our assembly and then create a dictionary pointing the name(i.e fire) with the type (FireAbility.cs). 
 
 <pre><code>public AbilityFactory(){
-    var abilityTypes = Assembly.GetAssembly(typeof(Ability)).GetTypes().Where(myType => !myType.IsAbstract && myType.IsSubclassOf(typeof(Ability)));
+    var abilityTypes = Assembly.GetAssembly(typeof(Ability)).GetTypes().
+                           Where(myType => !myType.IsAbstract && myType.IsSubclassOf(typeof(Ability)));
 
     abilitiesByName = new Dictionary<string, Type>();
 
@@ -34,16 +35,13 @@ The ability factory will have a constructor that will search for every Ability i
 
 Then when we want to search for a certain class to instantiate all we do is as the dictionary and if it exist, we instantiated:
 
-<pre><code>public AbilityFactory(){
-    var abilityTypes = Assembly.GetAssembly(typeof(Ability)).GetTypes().Where(myType => !myType.IsAbstract && myType.IsSubclassOf(typeof(Ability)));
-
-    abilitiesByName = new Dictionary<string, Type>();
-
-    foreach (var type in abilityTypes)
-    {
-        var tempEffect = Activator.CreateInstance(type) as Ability;
-        abilitiesByName.Add(tempEffect.Name, type);
+<pre><code>public Ability GetAbility(string abilityType){
+    if(abilitiesByName.ContainsKey(abilityType)){
+        Type type = abilitiesByName[abilityType];
+        var ability = Activator.CreateInstance(type) as Ability;
+        return ability;
     }
+    return null;
 }</code></pre>
 
 The benefit of having all of this objects descend from an abstract class is that when we isntantiate them, we can assing a Proccess method, that will execute for each class. For example: 
