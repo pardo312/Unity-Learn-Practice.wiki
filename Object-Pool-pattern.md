@@ -14,10 +14,11 @@ The pattern works by instantiating a certain number of objects to be used later,
 
 In our example we will examine cube spawner that will scale every cube until it gets to a certain scale, the it will destroy it. In the implementation of this object pooler I decided to be able to instantiate more objects in case we need it. I decided also to be able to say if we need the objects that our object pool has used, to be preserved or not. In case we don't, the currently used objects can be given as to another class as a new pooled object. This last ability is implemented in my code by the use of a list, but its better to use a Queue to this proccess. Here is the code of the object pool:
 
-<pre><code>private void Awake() {
+<pre><code>
+private void Awake() {
     pool = new List<GameObject>();
 
-    for(int i = 0; i<size;i++){
+    for(int i = 0; i < size;i++){
         GameObject cube = Instantiate(cubePrefab,this.transform);
         cube.SetActive(false);
         pool.Add(cube);
