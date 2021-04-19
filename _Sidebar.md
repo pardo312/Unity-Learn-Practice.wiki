@@ -12,6 +12,8 @@
 * [Flyweight pattern & Scriptable Objects](https://github.com/pardo312/Unity-Learn-Practice/wiki/Flyweight-pattern-&-Scriptable-Objects)
 * [Observer pattern](https://github.com/pardo312/Unity-Learn-Practice/wiki/Observer-pattern)
 * [State pattern](https://github.com/pardo312/Unity-Learn-Practice/wiki/State-pattern)
+* [Object Pool pattern](https://github.com/pardo312/Unity-Learn-Practice/wiki/Object-Pool-pattern)
+* [Factory pattern](https://github.com/pardo312/Unity-Learn-Practice/wiki/Factory-pattern)
 
 **ECS**
 
